@@ -40,6 +40,7 @@
     xdg-utils
     unzip
     zip
+    libarchive
     ripdrag
     localsend
     bluetuith

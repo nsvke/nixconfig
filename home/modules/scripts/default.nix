@@ -89,6 +89,16 @@ let
       } "$@"
     '';
   };
+  hs = pkgs.writeShellApplication {
+    name = "hs";
+    runtimeInputs = with pkgs; [ coreutils ];
+    text = builtins.readFile ./hs.sh;
+  };
+  hr = pkgs.writeShellApplication {
+    name = "hr";
+    runtimeInputs = with pkgs; [ coreutils ];
+    text = builtins.readFile ./hr.sh;
+  };
 in
 {
   home.packages = [
@@ -101,5 +111,7 @@ in
     hnet
     hfp
     newp
+    hs
+    hr
   ];
 }
