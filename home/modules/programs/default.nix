@@ -3,7 +3,7 @@
   imports = [
     ./niri
     ./yazi
-    ./atuin.nix
+    ./mcfly.nix
     ./direnv.nix
     ./firefox.nix
     ./fish.nix
@@ -23,7 +23,7 @@
         g = "git";
       };
     };
-    
+
     starship = {
       enable = true;
       enableFishIntegration = true;
@@ -41,7 +41,17 @@
     };
     zed-editor = {
       enable = true;
-      extensions = ["Git Firefly" "TOML" "Make" "LOG" "Nix" "Colored Zed Icons Theme" "Github Dark Default" "OCaml" "QML" ];
+      extensions = [
+        "Git Firefly"
+        "TOML"
+        "Make"
+        "LOG"
+        "Nix"
+        "Colored Zed Icons Theme"
+        "Github Dark Default"
+        "OCaml"
+        "QML"
+      ];
     };
 
     ghostty.enable = true;
@@ -64,7 +74,7 @@
 
     zathura = {
       enable = true;
-      extraConfig = ''set selection-clipboard clipboard'';
+      extraConfig = "set selection-clipboard clipboard";
     };
   };
 }
